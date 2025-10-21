@@ -1,4 +1,4 @@
-import { Button } from './components/ui/button'
+import About from './pages/About'
 
 function App() {
 
@@ -6,7 +6,7 @@ function App() {
   return (
     <>
       <h1>Ride Booking Management Frontend</h1>
-      <Button>Explore</Button>
+      <About/>
     </>
   )
 }
